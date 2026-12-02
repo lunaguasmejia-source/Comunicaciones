@@ -104,6 +104,11 @@ section.block{padding-block:clamp(2.5rem,5vw,4rem);border-top:1px solid var(--li
 .person{display:grid;grid-template-columns:auto minmax(0,1fr);gap:1rem;align-items:start}
 .avatar{width:3.2rem;height:3.2rem;border-radius:50%;display:grid;place-items:center;background:var(--warm-soft);color:var(--warm);font-family:var(--font-display);font-weight:800;font-size:1.2rem}
 .quote{border-top:1px solid var(--line);padding-top:1rem;display:grid;gap:.7rem}
+.btn{display:inline-block;padding:.45rem .95rem;border-radius:999px;background:var(--accent);color:var(--accent-fg);font-weight:600;font-size:.9rem;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.btns{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.3rem}
+.topics{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem}
+.topics span{font-size:.8rem;padding:.2rem .6rem;border-radius:999px;background:var(--accent-soft)}
 footer{border-top:1px solid var(--line);padding-block:2rem;color:var(--muted);font-size:.9rem}
 
 @media (max-width:760px){
@@ -249,7 +254,7 @@ footer{border-top:1px solid var(--line);padding-block:2rem;color:var(--muted);fo
       <div class="head">
         <p class="eyebrow">Evidencias</p>
         <h2>Mi trabajo</h2>
-        <p>Aquí va el trabajo que presenté: imágenes, enlaces a presentaciones o capturas.</p>
+        <p>Presentaciones y archivos que entregué durante la formación de comunicaciones.</p>
       </div>
       <div class="cols">
         <article class="card">
@@ -257,6 +262,28 @@ footer{border-top:1px solid var(--line);padding-block:2rem;color:var(--muted);fo
           <h3>Presentación de asertividad empática</h3>
           <p>Presentación de 7 diapositivas por etapas: portada, contraportada, diagrama general de las funciones del lenguaje, desarrollo de la función, ejemplo y despedida.</p>
           <p>Evidencia: presentación, con 80 % de imagen y 20 % de texto, donde expliqué la asertividad empática con un ejemplo cotidiano fácil de entender.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Luna Aguas Mejía · Isabella Zambrano</span>
+          <h3>Comunicación no verbal en la película El Abuelo</h3>
+          <p>Presentación de 12 diapositivas que analiza escenas de la película para identificar qué dicen los personajes sin hablar, apoyada en conceptos de la comunicación no verbal. Termina con una conclusión sobre el vínculo entre Igor y Ania.</p>
+          <div class="topics"><span>Kinesis</span><span>Microexpresiones</span><span>Proxemia</span><span>Paralenguaje</span><span>Emblemas</span><span>Ademanes</span><span>Vestimenta</span><span>Protocolo</span><span>Saludo</span></div>
+        </article>
+        <article class="card">
+          <span class="tag">Archivos</span>
+          <h3>Evidencias en Google Drive</h3>
+          <p>Archivos del trabajo de comunicaciones guardados en Google Drive.</p>
+          <div class="btns">
+            <a class="btn" href="https://drive.google.com/file/d/1OxeaKJnMt3546I58o5BoTcAcNQo7eIpy/view" target="_blank" rel="noopener">Archivo 1</a>
+            <a class="btn" href="https://drive.google.com/file/d/1d2qCajmTMEkEsKaiusf5ble6uCdkTwij/view" target="_blank" rel="noopener">Archivo 2</a>
+            <a class="btn" href="https://drive.google.com/file/d/1cjvfbSztZzyAeysYY7a0CdIMyZ0cclnh/view" target="_blank" rel="noopener">Archivo 3</a>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">Página web</span>
+          <h3>Esta página en GitHub Pages</h3>
+          <p>Versión publicada de este trabajo para consultar en línea.</p>
+          <div class="btns"><a class="btn" href="https://lunaguasmejia-source.github.io/Comunicaciones/" target="_blank" rel="noopener">Abrir la página</a></div>
         </article>
       </div>
     </div>
